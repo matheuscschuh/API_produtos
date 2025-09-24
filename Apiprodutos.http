@@ -1,0 +1,6 @@
+@Apiprodutos_HostAddress = http://localhost:5225
+
+GET {{Apiprodutos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
